@@ -1,0 +1,20 @@
+<Project>
+  <!-- Applied to all test projects in tests/ -->
+  <PropertyGroup Condition="$(MSBuildProjectDirectory.Contains('\tests\'))">
+    <CollectCoverage>true</CollectCoverage>
+    <CoverletOutputFormat>opencover</CoverletOutputFormat>
+    <Threshold>80</Threshold>
+    <ThresholdType>line,branch</ThresholdType>
+    <ThresholdStat>total</ThresholdStat>
+    <!-- Exclude auto-generated code from coverage -->
+    <ExcludeByAttribute>GeneratedCode</ExcludeByAttribute>
+  </PropertyGroup>
+
+  <!-- Applied to all projects -->
+  <PropertyGroup>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <LangVersion>13.0</LangVersion>
+  </PropertyGroup>
+</Project>

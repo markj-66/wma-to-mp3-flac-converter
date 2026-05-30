@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/WmaToMp3.Application/WmaToMp3.Application.csproj" />
+    <Project Path="src/WmaToMp3.Domain/WmaToMp3.Domain.csproj" />
+    <Project Path="src/WmaToMp3.Infrastructure/WmaToMp3.Infrastructure.csproj" />
+    <Project Path="src/WmaToMp3.Presentation/WmaToMp3.Presentation.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/WmaToMp3.Application.Tests/WmaToMp3.Application.Tests.csproj" />
+    <Project Path="tests/WmaToMp3.Domain.Tests/WmaToMp3.Domain.Tests.csproj" />
+    <Project Path="tests/WmaToMp3.Infrastructure.Tests/WmaToMp3.Infrastructure.Tests.csproj" />
+    <Project Path="tests/WmaToMp3.Presentation.Tests/WmaToMp3.Presentation.Tests.csproj" />
+  </Folder>
+</Solution>

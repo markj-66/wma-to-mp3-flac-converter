@@ -38,9 +38,23 @@
 
 ## Constitution Check
 
-*GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
+_GATE: Must pass before Phase 0 research. Re-check after Phase 1 design._
 
-[Gates determined based on constitution file]
+Verify all of the following before proceeding:
+
+- [ ] **I. Error Handling** — No `try/catch` blocks in new code. All methods that can fail
+      return `ErrorOr<T>`. All errors are typed `static readonly Error` fields in `*Errors` classes.
+      Infrastructure adapters convert all failures to `ErrorOr` values.
+- [ ] **II. Layered Architecture** — Dependency direction verified: Domain ← Application ← Infrastructure.
+      Presentation references only Application/Domain interfaces. No concrete cross-layer `new`.
+      Composition root is the sole wiring point.
+- [ ] **III. TDD** — Failing tests written before implementation. Both success and error paths
+      asserted. Infrastructure tests use stubs/fakes (no real file system or FFmpeg). Coverage
+      gate ≥ 80% enforced in CI.
+- [ ] **IV. Immutability** — All new domain models are `readonly record` / `readonly record struct`.
+      No `static` mutable state. No `async void`. No magic strings or numbers.
+- [ ] **V. DI** — All new services registered via DI container. Constructor injection only.
+      No `new` for services outside composition root or tests.
 
 ## Project Structure
 
@@ -57,6 +71,7 @@ specs/[###-feature]/
 ```
 
 ### Source Code (repository root)
+
 <!--
   ACTION REQUIRED: Replace the placeholder tree below with the concrete layout
   for this feature. Delete unused options and expand the chosen structure with
@@ -107,7 +122,7 @@ directories captured above]
 
 > **Fill ONLY if Constitution Check has violations that must be justified**
 
-| Violation | Why Needed | Simpler Alternative Rejected Because |
-|-----------|------------|-------------------------------------|
-| [e.g., 4th project] | [current need] | [why 3 projects insufficient] |
-| [e.g., Repository pattern] | [specific problem] | [why direct DB access insufficient] |
+| Violation                  | Why Needed         | Simpler Alternative Rejected Because |
+| -------------------------- | ------------------ | ------------------------------------ |
+| [e.g., 4th project]        | [current need]     | [why 3 projects insufficient]        |
+| [e.g., Repository pattern] | [specific problem] | [why direct DB access insufficient]  |

@@ -1,0 +1,17 @@
+C:\Dev\wma-to-mp3-converter\src\WmaToMp3.Infrastructure\obj\Debug\net10.0\WmaToMp3.Infrastructure.csproj.AssemblyReference.cache
+C:\Dev\wma-to-mp3-converter\src\WmaToMp3.Infrastructure\obj\Debug\net10.0\WmaToMp3.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Dev\wma-to-mp3-converter\src\WmaToMp3.Infrastructure\obj\Debug\net10.0\WmaToMp3.Infrastructure.AssemblyInfoInputs.cache
+C:\Dev\wma-to-mp3-converter\src\WmaToMp3.Infrastructure\obj\Debug\net10.0\WmaToMp3.Infrastructure.AssemblyInfo.cs
+C:\Dev\wma-to-mp3-converter\src\WmaToMp3.Infrastructure\obj\Debug\net10.0\WmaToMp3.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Dev\wma-to-mp3-converter\src\WmaToMp3.Infrastructure\bin\Debug\net10.0\WmaToMp3.Infrastructure.deps.json
+C:\Dev\wma-to-mp3-converter\src\WmaToMp3.Infrastructure\bin\Debug\net10.0\WmaToMp3.Infrastructure.dll
+C:\Dev\wma-to-mp3-converter\src\WmaToMp3.Infrastructure\bin\Debug\net10.0\WmaToMp3.Infrastructure.pdb
+C:\Dev\wma-to-mp3-converter\src\WmaToMp3.Infrastructure\bin\Debug\net10.0\WmaToMp3.Application.dll
+C:\Dev\wma-to-mp3-converter\src\WmaToMp3.Infrastructure\bin\Debug\net10.0\WmaToMp3.Domain.dll
+C:\Dev\wma-to-mp3-converter\src\WmaToMp3.Infrastructure\bin\Debug\net10.0\WmaToMp3.Application.pdb
+C:\Dev\wma-to-mp3-converter\src\WmaToMp3.Infrastructure\bin\Debug\net10.0\WmaToMp3.Domain.pdb
+C:\Dev\wma-to-mp3-converter\src\WmaToMp3.Infrastructure\obj\Debug\net10.0\WmaToMp3.71FD069A.Up2Date
+C:\Dev\wma-to-mp3-converter\src\WmaToMp3.Infrastructure\obj\Debug\net10.0\WmaToMp3.Infrastructure.dll
+C:\Dev\wma-to-mp3-converter\src\WmaToMp3.Infrastructure\obj\Debug\net10.0\refint\WmaToMp3.Infrastructure.dll
+C:\Dev\wma-to-mp3-converter\src\WmaToMp3.Infrastructure\obj\Debug\net10.0\WmaToMp3.Infrastructure.pdb
+C:\Dev\wma-to-mp3-converter\src\WmaToMp3.Infrastructure\obj\Debug\net10.0\ref\WmaToMp3.Infrastructure.dll

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "85eAVPW7Tis=",
+  "success": true,
+  "projectFilePath": "C:\\Dev\\wma-to-mp3-converter\\src\\WmaToMp3.Application\\WmaToMp3.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\markj\\.nuget\\packages\\erroror\\2.1.1\\erroror.2.1.1.nupkg.sha512"
+  ],
+  "logs": []
+}
