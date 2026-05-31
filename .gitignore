@@ -1,0 +1,55 @@
+# .NET build output
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+nuget.config
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Test results and coverage
+TestResults/
+coverage*/
+*.coverage
+*.coveragexml
+*.opencover.xml
+
+# Publish output
+publish/
+**/Properties/PublishProfiles/
+
+# Entity Framework migrations (keep if using EF)
+# *.cs migrations auto-generated — intentionally not excluded
+
+# Environment / secrets
+.env
+.env.*
+appsettings.Development.json
+appsettings.Local.json
+appsettings.Production.json
+appsettings.Staging.json
+!appsettings.json
+secrets.json
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.swp
+*~
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.code-workspace
